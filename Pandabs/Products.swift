@@ -1,3 +1,5 @@
+// Project author: Sid Reddy
+
 import Foundation
 
 /// Packaged foods whose barcodes work without a connection. Values come from their labels.

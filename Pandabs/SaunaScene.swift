@@ -1,3 +1,5 @@
+// Project author: Sid Reddy
+
 import SwiftUI
 
 /// Far infrared cabin: cedar walls, panels that glow softly, and one very relaxed panda.

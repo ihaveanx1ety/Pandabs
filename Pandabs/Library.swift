@@ -1,3 +1,5 @@
+// Project author: Sid Reddy
+
 import Foundation
 
 /// Built-in foods and exercises. Nutrition values are rounded per serving, mostly from USDA FoodData Central (October 2026).

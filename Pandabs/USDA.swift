@@ -1,3 +1,5 @@
+// Project author: Sid Reddy
+
 import Foundation
 
 /// About 13,000 generic foods from USDA FoodData Central (October 2026), shipped in the app and searched on the phone.

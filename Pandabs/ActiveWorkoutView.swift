@@ -1,3 +1,5 @@
+// Project author: Sid Reddy
+
 import SwiftUI
 
 struct ActiveWorkoutView: View {

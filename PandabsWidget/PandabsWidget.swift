@@ -1,3 +1,5 @@
+// Project author: Sid Reddy
+
 import ActivityKit
 import AppIntents
 import SwiftUI

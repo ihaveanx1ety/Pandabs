@@ -1,3 +1,5 @@
+// Project author: Sid Reddy
+
 /// Well-known splits to start from. Each can be edited once added.
 extension Library {
     static let popularSplits: [Split] = [

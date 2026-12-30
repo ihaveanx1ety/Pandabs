@@ -1,3 +1,5 @@
+// Project author: Sid Reddy
+
 /// US menu items. Chipotle, Domino's and In-N-Out are from the chains' own nutrition sheets;
 /// Subway, KFC and the Whoppers are USDA lab data from 2019 or earlier;
 /// the rest are from sites that republish chain data, so recipes may have changed since.

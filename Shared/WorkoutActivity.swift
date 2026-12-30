@@ -1,3 +1,5 @@
+// Project author: Sid Reddy
+
 #if os(iOS)
 import ActivityKit
 import Foundation

@@ -1,3 +1,5 @@
+// Project author: Sid Reddy
+
 import SwiftUI
 
 /// Two short cues per exercise. Shown only when the little animation is tapped.

@@ -1,3 +1,5 @@
+// Project author: Sid Reddy
+
 import Foundation
 import SwiftUI
 #if os(iOS)

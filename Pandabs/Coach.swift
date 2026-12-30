@@ -1,3 +1,5 @@
+// Project author: Sid Reddy
+
 import Foundation
 
 /// Calorie target math. Workout calories are deliberately never added back to the food budget.

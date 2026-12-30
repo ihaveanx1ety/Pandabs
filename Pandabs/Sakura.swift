@@ -1,3 +1,5 @@
+// Project author: Sid Reddy
+
 import SwiftUI
 
 /// A cherry tree that starts bare and is in full flower after 45 minutes of training.

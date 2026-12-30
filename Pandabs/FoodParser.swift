@@ -1,3 +1,5 @@
+// Project author: Sid Reddy
+
 import Foundation
 
 struct ParsedFood: Identifiable, Hashable {

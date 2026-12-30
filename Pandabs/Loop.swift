@@ -1,3 +1,5 @@
+// Project author: Sid Reddy
+
 import SwiftUI
 
 /// Drives a decorative animation for a few seconds, then stops completely, so an idle screen costs nothing.

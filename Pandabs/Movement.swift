@@ -1,3 +1,5 @@
+// Project author: Sid Reddy
+
 import SwiftUI
 
 /// A looping little panda for each movement. Poses are joint angles, so limbs keep their length as they swing.
