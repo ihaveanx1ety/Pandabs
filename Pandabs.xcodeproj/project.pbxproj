@@ -7,7 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		B00000000000000000000011 /* MugfulWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B00000000000000000000004 /* MugfulWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		B00000000000000000000011 /* PandabsWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B00000000000000000000004 /* PandabsWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -16,7 +16,7 @@
 			containerPortal = A00000000000000000000001 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = B00000000000000000000001;
-			remoteInfo = MugfulWidget;
+			remoteInfo = PandabsWidget;
 		};
 /* End PBXContainerItemProxy section */
 
@@ -27,7 +27,7 @@
 			dstPath = "";
 			dstSubfolderSpec = 13;
 			files = (
-				B00000000000000000000011 /* MugfulWidget.appex in Embed Foundation Extensions */,
+				B00000000000000000000011 /* PandabsWidget.appex in Embed Foundation Extensions */,
 			);
 			name = "Embed Foundation Extensions";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -35,13 +35,13 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		A00000000000000000000006 /* Mugful.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Mugful.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		B00000000000000000000004 /* MugfulWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MugfulWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A00000000000000000000006 /* Pandabs.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Pandabs.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B00000000000000000000004 /* PandabsWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = PandabsWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		A00000000000000000000004 /* Mugful */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Mugful; sourceTree = "<group>"; };
-		B00000000000000000000002 /* MugfulWidget */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = MugfulWidget; sourceTree = "<group>"; };
+		A00000000000000000000004 /* Pandabs */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Pandabs; sourceTree = "<group>"; };
+		B00000000000000000000002 /* PandabsWidget */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = PandabsWidget; sourceTree = "<group>"; };
 		B00000000000000000000003 /* Shared */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = Shared; sourceTree = "<group>"; };
 /* End PBXFileSystemSynchronizedRootGroup section */
 
@@ -66,8 +66,8 @@
 		A00000000000000000000002 = {
 			isa = PBXGroup;
 			children = (
-				A00000000000000000000004 /* Mugful */,
-				B00000000000000000000002 /* MugfulWidget */,
+				A00000000000000000000004 /* Pandabs */,
+				B00000000000000000000002 /* PandabsWidget */,
 				B00000000000000000000003 /* Shared */,
 				A00000000000000000000003 /* Products */,
 			);
@@ -76,8 +76,8 @@
 		A00000000000000000000003 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				A00000000000000000000006 /* Mugful.app */,
-				B00000000000000000000004 /* MugfulWidget.appex */,
+				A00000000000000000000006 /* Pandabs.app */,
+				B00000000000000000000004 /* PandabsWidget.appex */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -85,9 +85,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		A00000000000000000000005 /* Mugful */ = {
+		A00000000000000000000005 /* Pandabs */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = A00000000000000000000011 /* Build configuration list for PBXNativeTarget "Mugful" */;
+			buildConfigurationList = A00000000000000000000011 /* Build configuration list for PBXNativeTarget "Pandabs" */;
 			buildPhases = (
 				A00000000000000000000007 /* Sources */,
 				A00000000000000000000008 /* Frameworks */,
@@ -100,17 +100,17 @@
 				B00000000000000000000006 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				A00000000000000000000004 /* Mugful */,
+				A00000000000000000000004 /* Pandabs */,
 				B00000000000000000000003 /* Shared */,
 			);
-			name = Mugful;
-			productName = Mugful;
-			productReference = A00000000000000000000006 /* Mugful.app */;
+			name = Pandabs;
+			productName = Pandabs;
+			productReference = A00000000000000000000006 /* Pandabs.app */;
 			productType = "com.apple.product-type.application";
 		};
-		B00000000000000000000001 /* MugfulWidget */ = {
+		B00000000000000000000001 /* PandabsWidget */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = B00000000000000000000007 /* Build configuration list for PBXNativeTarget "MugfulWidget" */;
+			buildConfigurationList = B00000000000000000000007 /* Build configuration list for PBXNativeTarget "PandabsWidget" */;
 			buildPhases = (
 				B00000000000000000000008 /* Sources */,
 				B00000000000000000000009 /* Frameworks */,
@@ -121,12 +121,12 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				B00000000000000000000002 /* MugfulWidget */,
+				B00000000000000000000002 /* PandabsWidget */,
 				B00000000000000000000003 /* Shared */,
 			);
-			name = MugfulWidget;
-			productName = MugfulWidget;
-			productReference = B00000000000000000000004 /* MugfulWidget.appex */;
+			name = PandabsWidget;
+			productName = PandabsWidget;
+			productReference = B00000000000000000000004 /* PandabsWidget.appex */;
 			productType = "com.apple.product-type.app-extension";
 		};
 /* End PBXNativeTarget section */
@@ -138,7 +138,7 @@
 				BuildIndependentTargetsInParallel = 1;
 				LastUpgradeCheck = 1600;
 			};
-			buildConfigurationList = A00000000000000000000010 /* Build configuration list for PBXProject "Mugful" */;
+			buildConfigurationList = A00000000000000000000010 /* Build configuration list for PBXProject "Pandabs" */;
 			compatibilityVersion = "Xcode 16.0";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -151,8 +151,8 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				A00000000000000000000005 /* Mugful */,
-				B00000000000000000000001 /* MugfulWidget */,
+				A00000000000000000000005 /* Pandabs */,
+				B00000000000000000000001 /* PandabsWidget */,
 			);
 		};
 /* End PBXProject section */
@@ -194,7 +194,7 @@
 /* Begin PBXTargetDependency section */
 		B00000000000000000000006 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = B00000000000000000000001 /* MugfulWidget */;
+			target = B00000000000000000000001 /* PandabsWidget */;
 			targetProxy = B00000000000000000000012 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -236,7 +236,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 2;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "Mugful-Info.plist";
+				INFOPLIST_FILE = "Pandabs-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = Pandabs;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
 				INFOPLIST_KEY_NSCameraUsageDescription = "Pandabs uses the camera to scan food barcodes.";
@@ -265,7 +265,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 2;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "Mugful-Info.plist";
+				INFOPLIST_FILE = "Pandabs-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = Pandabs;
 				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.healthcare-fitness";
 				INFOPLIST_KEY_NSCameraUsageDescription = "Pandabs uses the camera to scan food barcodes.";
@@ -292,7 +292,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 2;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "MugfulWidget-Info.plist";
+				INFOPLIST_FILE = "PandabsWidget-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = Pandabs;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -314,7 +314,7 @@
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 2;
 				GENERATE_INFOPLIST_FILE = YES;
-				INFOPLIST_FILE = "MugfulWidget-Info.plist";
+				INFOPLIST_FILE = "PandabsWidget-Info.plist";
 				INFOPLIST_KEY_CFBundleDisplayName = Pandabs;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
@@ -333,7 +333,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		A00000000000000000000010 /* Build configuration list for PBXProject "Mugful" */ = {
+		A00000000000000000000010 /* Build configuration list for PBXProject "Pandabs" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A00000000000000000000012 /* Debug */,
@@ -342,7 +342,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		A00000000000000000000011 /* Build configuration list for PBXNativeTarget "Mugful" */ = {
+		A00000000000000000000011 /* Build configuration list for PBXNativeTarget "Pandabs" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				A00000000000000000000014 /* Debug */,
@@ -351,7 +351,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		B00000000000000000000007 /* Build configuration list for PBXNativeTarget "MugfulWidget" */ = {
+		B00000000000000000000007 /* Build configuration list for PBXNativeTarget "PandabsWidget" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				B00000000000000000000013 /* Debug */,

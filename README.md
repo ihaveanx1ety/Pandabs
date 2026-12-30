@@ -1,8 +1,8 @@
 # Pandabs
 
-A workout and calorie tracker I made for iOS. I lift pretty regularly and wanted one app where I could track my food and workouts without switching between apps.
+Pandabs (previously called Mugful) started out of frustration with having to pay for apps just to track my workouts and food intake. I was taking a Data Structures class at the time, so I decided to make my own tracker as a personal project.
 
-It started off as a Python project and I later built the iOS version in Xcode with AI assistance. I'm still working on it.
+It started off in Python and I later brought it to iOS using Xcode with AI assistance. I'm still working on it.
 
 ## Screenshots
 
@@ -34,6 +34,6 @@ Swift, SwiftUI, SQLite (FTS5), WidgetKit, ActivityKit and AVFoundation.
 
 ## Running the app
 
-Open `Mugful.xcodeproj` in Xcode, select the Mugful scheme and run it on an iPhone or simulator. You might need to set your own signing team if you're running it on a physical device.
+Open `Pandabs.xcodeproj` in Xcode, select the Pandabs scheme and run it on an iPhone or simulator. You might need to set your own signing team if you're running it on a physical device.
 
 Food data is from [USDA FoodData Central](https://fdc.nal.usda.gov/). Barcode lookups for products that aren't found locally use [Open Food Facts](https://world.openfoodfacts.org/).

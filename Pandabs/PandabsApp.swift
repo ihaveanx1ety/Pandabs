@@ -2,15 +2,15 @@ import SwiftUI
 
 #if os(iOS)
 @main
-struct MugfulApp: App {
+struct PandabsApp: App {
     private static let live = Store(url: Store.defaultURL)
-    @StateObject private var store = MugfulApp.live
+    @StateObject private var store = PandabsApp.live
     @Environment(\.scenePhase) private var phase
     @AppStorage("lock") private var lock = false
     init() {
         // The app may be started in the background just for one of these.
         WorkoutActions.run = { action in
-            let s = MugfulApp.live
+            let s = PandabsApp.live
             s.retryLoad()
             switch action {
             case .done(let id): s.tickNext(ifStill: id)

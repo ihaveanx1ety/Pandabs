@@ -4,7 +4,7 @@ import SwiftUI
 import WidgetKit
 
 @main
-struct MugfulWidgets: WidgetBundle {
+struct PandabsWidgets: WidgetBundle {
     var body: some Widget { WorkoutLive() }
 }
 
